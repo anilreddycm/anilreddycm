@@ -130,9 +130,9 @@ Hi 👋 I'm **Anil Kumar Reddy**, a passionate Full-Stack Developer and Computer
 
 I'm always excited to connect with fellow developers, collaborate on projects, or chat about technology. Feel free to reach out to me!
 
-- **LinkedIn:** [Anil Kumar Reddy](https://www.linkedin.com/in/anil-kumar-reddy-chinna-mekala-99ab47313)
-- **Portfolio Website:** [anilreddycm.github.io/anil-portfolio/](https://anilreddycm.github.io/anil-portfolio/)
-- **GitHub Profile:** [github.com/anilreddycm](https://github.com/anilreddycm)
+- <img src="https://img.icons8.com/color/48/linkedin.png" width="20" height="20" alt="LinkedIn" /> **LinkedIn:** [Anil Kumar Reddy](https://www.linkedin.com/in/anil-kumar-reddy-chinna-mekala-99ab47313)
+- <img src="https://img.icons8.com/color/48/domain.png" width="20" height="20" alt="Portfolio" /> **Portfolio Website:** [anilreddycm.github.io/anil-portfolio/](https://anilreddycm.github.io/anil-portfolio/)
+- <img src="https://img.icons8.com/color/48/github.png" width="20" height="20" alt="GitHub" /> **GitHub Profile:** [github.com/anilreddycm](https://github.com/anilreddycm)
 
 ---
 <p align="center">
