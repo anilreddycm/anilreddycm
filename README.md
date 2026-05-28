@@ -36,7 +36,7 @@ Hi 👋 I'm **Anil Kumar Reddy**, a passionate Full-Stack Developer and Computer
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.herokuapp.com/?username=anilreddycm&theme=onedark" alt="anilreddycm trophies" />
+    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=anilreddycm&theme=onedark" alt="anilreddycm trophies" />
   </a>
 </p>
 
@@ -111,10 +111,10 @@ Hi 👋 I'm **Anil Kumar Reddy**, a passionate Full-Stack Developer and Computer
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=anilreddycm&show_icons=true&theme=tokyonight" alt="Anil's GitHub Stats" height="195px" />
+    <img src="https://github-readme-stats.shion.dev/api?username=anilreddycm&show_icons=true&theme=tokyonight" alt="Anil's GitHub Stats" height="195px" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anilreddycm&layout=compact&theme=tokyonight" alt="Anil's Top Languages" height="195px" />
+    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=anilreddycm&layout=compact&theme=tokyonight" alt="Anil's Top Languages" height="195px" />
   </a>
 </p>
 
