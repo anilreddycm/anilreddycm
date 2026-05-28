@@ -5,12 +5,12 @@
 
 <p align="center">
   <a href="https://github.com/anilreddycm">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=39C0C8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Web+Apps;Welcome+to+my+profile!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=39C0C8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Web+Apps;Welcome+to+my+profile!" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghvc/?username=anilreddycm&label=Profile%20Views&color=0e76a8&style=flat-square" alt="anilreddycm" />
+  <img src="https://komarev.com/ghpvc/?username=anilreddycm&label=Profile%20Views&color=0e76a8&style=flat-square" alt="anilreddycm" />
 </p>
 
 ---
